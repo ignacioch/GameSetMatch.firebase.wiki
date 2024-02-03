@@ -93,6 +93,20 @@ Groups (Subcollection): A structure similar to the active groups, preserving the
 
 ### Players
 
+```
+├── Players (Collection)
+│   ├── player1_id (Document)
+│   │   ├── name: "John Doe"
+│   │   ├── email: "john@example.com"
+│   │   ├── DOB: "1990-01-01"
+│   │   ├── level: "Intermediate"
+│   │   └── leagues: ["league123", "league456"]
+│   ├── player2_id (Document)
+│   │   └── ... (other player details)
+│   └── ... (more player documents)
+```
+
+
 This collection stores information about players participating in the leagues.
 
 **Document ID**: Unique identifier for each player (player_id).
@@ -106,6 +120,19 @@ Fields in Each Player Document
 - `leagues`: A list of league IDs that the player is participating in.
 
 ### Matches
+
+```
+└── Matches (Collection)
+    ├── match1_id (Document)
+    │   ├── player_a_id: "player1_id"
+    │   ├── player_b_id: "player2_id"
+    │   ├── score: "6-3, 6-4"
+    │   ├── date: "2023-03-28"
+    │   └── location: "Court 1"
+    ├── match2_id (Document)
+    │   └── ... (other match details)
+    └── ... (more match documents)
+```
 
 This collection stores information about individual matches played in the leagues.
 
