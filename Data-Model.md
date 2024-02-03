@@ -90,3 +90,31 @@ Each group document contains:
 
 Each document represents a completed round (e.g., round1, round2) and contains:
 Groups (Subcollection): A structure similar to the active groups, preserving the details of groups and matches for historical reference.
+
+### Players
+
+This collection stores information about players participating in the leagues.
+
+**Document ID**: Unique identifier for each player (player_id).
+
+Fields in Each Player Document
+
+- `name` : The player's name.
+- `email`: The player's email address.
+- `DOB`: The player's date of birth.
+- `level`: The player's skill level (e.g., "beginner", "intermediate").
+- `leagues`: A list of league IDs that the player is participating in.
+
+### Matches
+
+This collection stores information about individual matches played in the leagues.
+
+**Document ID**: Unique identifier for each match (match_id).
+
+Fields in Each Match Document
+
+- `player_a_id` : Player ID of the first player.
+- `player_b_id` : Player ID of the second player.
+- `score`: The score of the match.
+- `date`: The date on which the match was played.
+- `location`: The location of the match.
