@@ -1,4 +1,4 @@
-Most of the requests should be commented in 
+Most of the requests should be commented in [main.py](https://github.com/ignacioch/GameSetMatch.firebase/blob/main/functions/main.py)
 
 * [Register Player](#register-player)
 
