@@ -145,3 +145,17 @@ Fields in Each Match Document
 - `score`: The score of the match.
 - `date`: The date on which the match was played.
 - `location`: The location of the match.
+
+### Areas
+
+```
+Areas (Collection)
+|
+|-- area1_id (Document)
+|   |-- country: "Country A"
+|   |-- subarea: "Subarea A1"
+|
+|-- area2_id (Document)
+    |-- country: "Country A"
+    |-- subarea: "Subarea A2"
+```
