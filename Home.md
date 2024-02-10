@@ -1,1 +1,4 @@
 Welcome to the GameSetMatch.firebase wiki!
+
+* [Data Model](https://github.com/ignacioch/GameSetMatch.firebase/wiki/Data-Model)
+* [Requests]()
