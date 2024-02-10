@@ -7,7 +7,7 @@ Leagues (Collection)
 │
 └── league123 (Document)
     ├── league_name: "North City League"
-    ├── location: "North City"
+    ├── location: "area1_id"  # Reference to Areas Collection
     ├── current_round: 2
     ├── running: False
     ├── Groups (Subcollection)
@@ -129,7 +129,7 @@ Fields in Each Player Document
     │   ├── player_b_id: "player2_id"
     │   ├── score: "6-3, 6-4"
     │   ├── date: "2023-03-28"
-    │   └── location: "Court 1"
+    │   └── location: "area1_id"  # Reference to Areas Collection
     ├── match2_id (Document)
     │   └── ... (other match details)
     └── ... (more match documents)
