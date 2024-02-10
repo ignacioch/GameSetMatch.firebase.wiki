@@ -1,6 +1,6 @@
 Most of the requests should be commented in 
 
-- Register Player(#register-player)
+* [Register Player](#register-player)
 
 ## Register Player
 
