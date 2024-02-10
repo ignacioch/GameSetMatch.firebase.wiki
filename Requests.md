@@ -27,3 +27,18 @@ def registerPlayer(req: https_fn.Request) -> https_fn.Response:
         date of birth (DOB), level, and areas of interest.
     """
 ```
+
+Example request :
+
+```bash
+curl -X POST [API_ENDPOINT]/registerPlayer \
+-H "Content-Type: application/json" \
+-d '{
+      "name": "John Doe",
+      "email": "john@example.com",
+      "DOB": "1990-01-01",
+      "level": "beginner",
+      "areas": ["North City", "South City"]
+    }'
+```
+```
