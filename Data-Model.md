@@ -7,7 +7,7 @@ Leagues (Collection)
 │
 └── league123 (Document)
     ├── league_name: "North City League"
-    ├── location: "area1_id"  # Reference to Areas Collection
+    ├── area: "area1_id"  # Reference to Areas Collection
     ├── current_round: 2
     ├── running: False
     ├── Groups (Subcollection)
