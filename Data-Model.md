@@ -102,6 +102,7 @@ Groups (Subcollection): A structure similar to the active groups, preserving the
 │   │   ├── level: "Intermediate"
 │   │   └── leagues: ["league123", "league456"]
 |   │   └── areas: ["area1_id", "area2_id"]  # References to Areas Collection
+|   |   └── ranking : 1200
 │   ├── player2_id (Document)
 │   │   └── ... (other player details)
 │   └── ... (more player documents)
