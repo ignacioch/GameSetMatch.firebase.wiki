@@ -1,5 +1,3 @@
-## Ranking System
-
 ### Overview
 
 Our objective is to create an engaging, fair, and competitive points-based ranking system for a sports app focusing on single-player sports, such as tennis. This system aims to cater to players of varying skill levels, encouraging them to challenge themselves and others, while ensuring the integrity and enjoyment of the game.
