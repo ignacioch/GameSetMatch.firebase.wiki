@@ -2,7 +2,7 @@ Most of the requests should be commented in [main.py](https://github.com/ignacio
 
 * [Register Player](#register-player)
 * [Create League](#create-league)
-* [startRound](#start-round)
+* [Start Round](#start-round)
 
 ## Register Player
 
