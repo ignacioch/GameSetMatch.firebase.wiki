@@ -68,6 +68,19 @@ def createLeague(req: https_fn.Request) -> https_fn.Response:
     return api.createLeague(req)
 ```
 
+Example Request
+
+```bash
+curl -X POST [API_ENDPOINT]/createLeague \
+-H "Content-Type: application/json" \
+-d '{
+    "league_name": "North City League",
+    "area_id": "area123",
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+}'
+```
+
 ## startRound
 
 ```python
@@ -97,4 +110,15 @@ def startRound(req: https_fn.Request) -> https_fn.Response:
         ValueError: If the league does not have unallocated players or if the league_id does not correspond to an existing league.
     """
     return api.startARound(req)
+```
+
+Example Request
+
+```bash
+curl -X POST [API_ENDPOINT]/startRound \
+-H "Content-Type: application/json" \
+-d '{
+    "league_id": "league123"
+}'
+
 ```
